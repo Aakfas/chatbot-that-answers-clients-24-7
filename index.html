@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atlas Stay Hotel Chatbot</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <div class="chat-card">
+      <header class="chat-header">
+        <div class="brand-mark">A</div>
+        <div class="brand-text">
+          <h1>Atlas Stay Hotel</h1>
+          <p>Agadir · 400 MAD/night · WiFi · Breakfast · Pool</p>
+        </div>
+      </header>
+
+      <section class="quick-actions">
+        <button class="quick-btn" data-prompt="How much is a room?" type="button">Price</button>
+        <button class="quick-btn" data-prompt="What services do you offer?" type="button">Services</button>
+        <button class="quick-btn" data-prompt="Where is the hotel located?" type="button">Location</button>
+        <button class="quick-btn" data-prompt="I want to book a room" type="button">Book a Room</button>
+      </section>
+
+      <main class="chat-body" id="chatBody">
+        <div class="message bot">
+          <div class="bubble">
+            Welcome to Atlas Stay Hotel in Agadir. How can I help you today?
+          </div>
+        </div>
+      </main>
+
+      <form class="chat-input-area" id="chatForm">
+        <input
+          id="messageInput"
+          type="text"
+          placeholder="Ask about price, services, or booking..."
+          autocomplete="off"
+        />
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
